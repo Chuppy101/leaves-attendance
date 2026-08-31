@@ -437,6 +437,13 @@ h1 {
 }
 
 .ui-button {
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+
   height: var(--control-height);
   gap: var(--spacing-2);
   padding-inline: var(--spacing-4);

@@ -4,7 +4,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 
 import { cn } from "../../lib/utils";
 
-const buttonVariants = cva("ui-button inline-flex items-center justify-center", {
+const buttonVariants = cva("ui-button", {
   variants: {
     variant: {
       outline: "ui-button--outline",
