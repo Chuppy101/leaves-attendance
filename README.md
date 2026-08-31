@@ -24,5 +24,3 @@ npm run dev
 npm run build
 npm run preview
 ```
-
-Для Vercel достаточно импортировать GitHub-репозиторий: пресет Vite, команда `npm run build`, каталог `dist`. SPA-маршруты настроены в `vercel.json`.
